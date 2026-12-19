@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BayarKita – Bayar Tagihan & Isi Pulsa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+<body>
+<div class="app">
+  <aside aria-label="Menu utama">
+    <div class="logo"><span class="mark">B</span>Bayar<span>Kita</span></div>
+    <nav id="nav"></nav>
+    <div class="side-end"><button class="nb" id="themeBtn" aria-label="Ganti tema">🌓 Tema gelap/terang</button></div>
+  </aside>
+  <main id="main" tabindex="-1"></main>
+</div>
+<nav class="bn" id="bn" aria-label="Menu bawah"></nav>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+<div id="modalRoot"></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
